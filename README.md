@@ -1,12 +1,12 @@
 <a id="project-overview-added"></a>
 
-[프로젝트 안내](#project-overview-added) · [기존 README 전체 내용](#original-readme-preserved)
-
-# 2025 Open Source Software Practice
+# 오픈소스 소프트웨어 실습
 
 **오픈소스 소프트웨어 수업에서 표준 폴더 구조와 Git 작업을 연습한 저장소입니다.**
 
 2025년 10월 16일 실습 기록을 바탕으로 Markdown, 정규표현식, 소스·문서·테스트 폴더 구성을 다뤘습니다.
+
+[상세 실습 기록](#original-readme-preserved)
 
 ## 폴더 구성
 
